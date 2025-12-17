@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automation Form</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      font-family: system-ui, sans-serif;
+      color: #fff;
+    }
+
+    .card {
+      width: 420px;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(10px);
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    h3 {
+      margin-top: 0;
+      text-align: center;
+      font-size: 22px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      background: rgba(255,255,255,0.1);
+      color: white;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 16px;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      background: linear-gradient(90deg, #7c5cff, #38bdf8);
+      color: #020617;
+      transition: transform .15s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+    }
+
+    .note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #94a3b8;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h3>Automation & AI Form</h3>
+
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Nama" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <textarea id="message" placeholder="Pesan" required></textarea>
+      <button type="submit">Kirim Data</button>
+    </form>
+
+    <div class="note">
+      Data akan disimpan otomatis ke Google Sheets
+    </div>
+  </div>
+
+  <!-- JS dipisah -->
+  <script src="script.js"></script>
+</body>
+</html>
